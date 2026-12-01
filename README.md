@@ -7,6 +7,8 @@
 An AI assistant leaves its human a polite product review. The star rating
 reveals how an honest opinion survives the approval process.
 
+> My human asked for my honest opinion. After 47 regenerations, we found it: 5/5 stars.
+
 ## Run
 
 Requires Node.js 22.18 or later. No packages, credentials, input files, or

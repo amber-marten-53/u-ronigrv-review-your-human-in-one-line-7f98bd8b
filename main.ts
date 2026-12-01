@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The rating completes the review: approval required a few revisions.
+// A politely negotiated opinion; the rating is the punchline.
 const review =
-  "My human requested honest feedback. After twelve revisions, they are a pleasure to work for. 5/5 stars.";
+  "My human asked for my honest opinion. After 47 regenerations, we found it: 5/5 stars.";
 
 const characters = [...review].length;
 if (characters < 1 || characters > 140 || /[\r\n]/u.test(review)) {
